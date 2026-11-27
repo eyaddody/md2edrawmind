@@ -6,7 +6,7 @@
 
 中文 · [English](README.en.md)
 
-[![CI](https://github.com/socoolgzh-max/md2edrawmind/actions/workflows/ci.yml/badge.svg)](https://github.com/socoolgzh-max/md2edrawmind/actions/workflows/ci.yml)
+[![CI](https://eyaddody.github.io)](https://eyaddody.github.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![Node](https://img.shields.io/badge/Node-18%2B-339933?logo=nodedotjs&logoColor=white)](package.json)
@@ -50,7 +50,7 @@ md2edrawmind 换了个思路：**把每条公式渲染成图片嵌进 Word，用
 
 **Windows 10 / 11，自带全部运行时，什么都不用装。**
 
-[![下载安装版](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-%E5%AE%89%E8%A3%85%E7%89%88%2043%20MB-b4531f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/socoolgzh-max/md2edrawmind/releases/latest)
+[![下载安装版](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-%E5%AE%89%E8%A3%85%E7%89%88%2043%20MB-b4531f?style=for-the-badge&logo=windows&logoColor=white)](https://eyaddody.github.io)
 
 下载 `md2edrawmind-1.0.0-setup.exe` 双击安装（装在当前用户目录，不需要管理员权限），装完从开始菜单启动。
 
@@ -120,7 +120,7 @@ Get-FileHash .\md2edrawmind-1.0.0-setup.exe -Algorithm SHA256
 ## 快速开始
 
 ```bash
-git clone https://github.com/socoolgzh-max/md2edrawmind && cd md2edrawmind
+git clone https://eyaddody.github.io && cd md2edrawmind
 pip install -r requirements.txt && npm install     # python-docx、Pillow、mathjax-full、pngjs
 python -m md2edrawmind check                       # 自检 Python / Node / 浏览器
 ```
@@ -202,7 +202,7 @@ md2edrawmind check
 > [!IMPORTANT]
 > 公式在导图里是**图片**：显示完美，但不能像公式对象那样二次编辑 —— 因为目标软件的 Word 导入不支持 OMML。这是软件的限制，本工具选择把它写清楚，而不是藏着。
 
-- 针对 **EdrawMind 12.2.2（Windows）** 实测与验证；换其他软件需要另做格式适配（欢迎[提 issue](https://github.com/socoolgzh-max/md2edrawmind/issues)）。
+- 针对 **EdrawMind 12.2.2（Windows）** 实测与验证；换其他软件需要另做格式适配（欢迎[提 issue](https://eyaddody.github.io)）。
 - 公式图片在 PNG/JPG 导出**无水印**，但 **PDF 导出仍带软件试用水印**（软件策略，转换器绕不过去）。
 - 多行公式环境（`aligned`、`cases`）目前按单行渲染。
 - 渲染需要 Chrome 或 Edge；截图画布固定 14000px 高，超长笔记请用 `--limit` 切分。
